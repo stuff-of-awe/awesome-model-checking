@@ -17,6 +17,17 @@ Finite-state, symbolic, temporal, probabilistic and refinement-oriented model ch
 - [PRISM](https://www.prismmodelchecker.org/) — Quantitative probabilistic model checking with explicit modeling assumptions.
 - [ProB](https://prob.hhu.de/) — Model checking and animation for B-family and Event-B specifications.
 
+## Probabilistic models, hybrid systems and model finding
+
+Resource review, 8 December 2026.
+
+- [KeYmaera X](https://keymaerax.org/) — Work through a hybrid-system proof in differential dynamic logic and identify its continuous-evolution assumptions.
+- [Storm](https://www.stormchecker.org/) — Choose a probabilistic model type and property, then inspect which analysis engine and numerical settings an example uses.
+- [NuSMV](https://nusmv.fbk.eu/) — Check a CTL or LTL property on a symbolic finite-state model and inspect a counterexample trace when available.
+- [Berkeley ABC](https://people.eecs.berkeley.edu/~alanmi/abc/) — Explore logic synthesis and equivalence checking on a circuit representation. Record the selected command and its proof obligation.
+- [Nunchaku](https://github.com/nunchaku-inria/nunchaku) — Inspect a finite model for a higher-order specification and the transformations used to produce the model-finding problem.
+- [UPPAAL Stratego](https://uppaal.org/features/) — Find the strategy-synthesis extension for timed or stochastic models. Record the edition, objective and strategy semantics.
+
 ## Benchmark, examples and community paths
 
 - [UPPAAL](https://uppaal.org/) — Timed-automata verification; check edition, licensing and model semantics.
